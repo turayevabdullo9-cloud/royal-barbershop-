@@ -1,0 +1,220 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-serif: "Cinzel", Georgia, serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-gold-50: #FCF9F2;
+  --color-gold-100: #F6EDB9;
+  --color-gold-200: #ECD473;
+  --color-gold-300: #E2B73C;
+  --color-gold-400: #D4AF37; /* Royal Gold Accent */
+  --color-gold-500: #B89028;
+  --color-gold-600: #93701E;
+  --color-gold-700: #6D5116;
+  --color-gold-800: #48340F;
+  --color-gold-900: #251908;
+}
+
+/* Custom scrollbars and luxury effects */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ECD473;
+}
+
+.glass-card {
+  background: rgba(18, 18, 18, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-card-hover:hover {
+  border-color: rgba(212, 175, 55, 0.41);
+  box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.2);
+  transform: translateY(-2px);
+}
+
+.gold-glow {
+  text-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.1);
+}
+
+/* Global scroll smoothing and premium background color */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #030303;
+  color: #f1f5f9;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light mode overrides for complete compatibility and luxury experience */
+html.light body {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+/* Hard force white text for cinematic backgrounds */
+.text-white-force {
+  color: #ffffff !important;
+}
+.text-slate-200-force {
+  color: #e2e8f0 !important;
+}
+.text-slate-300-force {
+  color: #cbd5e1 !important;
+}
+.text-slate-400-force {
+  color: #94a3b8 !important;
+}
+
+html.light .glass-card {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border-color: rgba(212, 175, 55, 0.35) !important;
+  color: #0f172a !important;
+}
+
+html.light .bg-transparent {
+  background-color: transparent !important;
+}
+
+html.light nav {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  border-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+html.light nav.bg-transparent {
+  background-color: transparent !important;
+}
+
+/* Base element light mode mappings */
+html.light .bg-black,
+html.light .bg-\[\#030303\],
+html.light .bg-\[\#050505\],
+html.light .bg-\[\#0a0a0a\],
+html.light .bg-\[\#0c0c0c\],
+html.light .bg-\[\#121212\] {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-slate-900,
+html.light .bg-slate-950,
+html.light .bg-\[\#0b0b0b\] {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .bg-slate-900\/50,
+html.light .bg-slate-900\/40,
+html.light .bg-black\/40,
+html.light .bg-black\/20 {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+html.light .text-white,
+html.light .text-slate-100,
+html.light .text-slate-200 {
+  color: #0d1527 !important;
+}
+
+html.light .text-slate-300,
+html.light .text-slate-400 {
+  color: #273549 !important;
+}
+
+html.light .text-slate-500 {
+  color: #4b5a6f !important;
+}
+
+html.light .border-slate-800,
+html.light .border-slate-900,
+html.light .border-slate-800\/50,
+html.light .border-slate-900\/40,
+html.light .border-gold-400\/5,
+html.light .border-gold-400\/10 {
+  border-color: rgba(212, 175, 55, 0.22) !important;
+}
+
+html.light .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+
+/* Light mode specific elements */
+html.light input,
+html.light select,
+html.light textarea {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+html.light input:focus,
+html.light select:focus,
+html.light textarea:focus {
+  border-color: #d4af37 !important;
+  outline: none !important;
+}
+
+html.light .text-gold-400 {
+  color: #b89028 !important;
+}
+
+html.light .hover\:text-gold-300:hover {
+  color: #93701e !important;
+}
+
+html.light .bg-gold-400\/10 {
+  background-color: rgba(212, 175, 55, 0.1) !important;
+}
+
+html.light .border-gold-400\/30 {
+  border-color: rgba(212, 175, 55, 0.5) !important;
+}
+
+/* Keep gold buttons readable and fully visible */
+html.light .bg-gold-400,
+html.light .bg-gradient-to-r.from-gold-400,
+html.light .from-gold-400 {
+  background: #d4af37 !important;
+  color: #030303 !important;
+  border-color: #b89028 !important;
+}
+
+html.light .bg-gradient-to-r.from-gold-400:hover,
+html.light .bg-gold-400:hover {
+  background: #ecd473 !important;
+}
+
+html.light .booking-stats-box {
+  background-color: #ffffff !important;
+  border: 1px solid rgba(212, 175, 55, 0.25) !important;
+}
+
+

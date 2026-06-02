@@ -1,0 +1,171 @@
+{
+  "services": [
+    {
+      "id": "s_1780382916164",
+      "name": "Old Money Wave",
+      "description": "Aristokratik tarzda shakllantirilgan, orqa tomoni uzunroq va sochga chiroyli hajm beradigan Old Money turmagi.",
+      "duration": "45 daqiqa",
+      "price": "160,000 UZS",
+      "iconName": "Scissors",
+      "image": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80",
+      "category": "haircut"
+    },
+    {
+      "id": "s_1780382927774",
+      "name": "Wolf Cut Shaggy",
+      "description": "O'ziga xos uslubni istovchilar uchun ko'p qatlamli, hajmli va dinamik Wolf Cut.",
+      "duration": "45 daqiqa",
+      "price": "180,000 UZS",
+      "iconName": "Scissors",
+      "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80",
+      "category": "haircut"
+    },
+    {
+      "id": "s_1780382934005",
+      "name": "French Crop Premium",
+      "description": "Tekis qisqa portlash peshona va yonbosh qismlarda chuqur teri fade bilan chizilgan chiziqli o'ta zamonaviy soch turmagi.",
+      "duration": "45 daqiqa",
+      "price": "140,000 UZS",
+      "iconName": "Scissors",
+      "image": "https://images.unsplash.com/photo-1512864084360-7c0c4d0a0845?auto=format&fit=crop&w=600&q=80",
+      "category": "haircut"
+    },
+    {
+      "id": "s_1780382941659",
+      "name": "Textured Fringe",
+      "description": "Old qismi teksturali qilib qatlamlangan, peshonaga bejirim tushadigan va styling qilish qulay bo'lgan zamonaviy turmak.",
+      "duration": "45 daqiqa",
+      "price": "130,000 UZS",
+      "iconName": "Scissors",
+      "image": "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80",
+      "category": "haircut"
+    },
+    {
+      "id": "s_1780382946973",
+      "name": "Buzz Cut Ultra",
+      "description": "Burchaklari o'ta aniq kesilgan va bosh shakliga ideal tushadigan klassik Buzz Cut turmagi.",
+      "duration": "45 daqiqa",
+      "price": "120,000 UZS",
+      "iconName": "Scissors",
+      "image": "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80",
+      "category": "haircut"
+    }
+  ],
+  "barbers": [
+    {
+      "id": "b1",
+      "name": "Abdullo Turayev",
+      "experience": "12+ yillik tajriba (Asoschi va Bosh Sartarosh)",
+      "specialties": [
+        "Klassik qaychi kesimi",
+        "Shohona issiq sochiqli ustarada soqol olish",
+        "Qirollik to'liq VIP rituali"
+      ],
+      "isMainBarber": true,
+      "isActive": true,
+      "image": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80",
+      "workHours": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00",
+        "23:00"
+      ]
+    },
+    {
+      "id": "b2",
+      "name": "Aziz Karim",
+      "experience": "6 yillik tajriba (Fade mutaxassisi)",
+      "specialties": [
+        "Drop Fade",
+        "Burst Fade",
+        "Chiziqlar va soch tatuirovkasi"
+      ],
+      "isMainBarber": false,
+      "isActive": true,
+      "image": "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80",
+      "workHours": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00"
+      ]
+    },
+    {
+      "id": "b3",
+      "name": "Rustam Jalil",
+      "experience": "8 yillik tajriba (Soqol me'mori)",
+      "specialties": [
+        "Maftunkor soqol shakllantirish",
+        "Issiq sochiqli terapiya",
+        "Yuzni detoksifikasiya qilish"
+      ],
+      "isMainBarber": false,
+      "isActive": true,
+      "image": "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80",
+      "workHours": [
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00",
+        "23:00"
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk1",
+      "fullName": "Davron Ergashev",
+      "phone": "+998901234567",
+      "barberId": "b1",
+      "barberName": "Abdullo Turayev",
+      "serviceId": "s6",
+      "serviceName": "Qirollik To'liq Ritual Xizmati (VIP)",
+      "date": "2026-05-23",
+      "time": "11:00",
+      "status": "approved",
+      "createdAt": "2026-05-23T01:16:21.563Z"
+    },
+    {
+      "id": "bk2",
+      "fullName": "Dilshod Mansurov",
+      "phone": "+998914445566",
+      "barberId": "b2",
+      "barberName": "Aziz Karim",
+      "serviceId": "s1",
+      "serviceName": "Qirollik Soch Turmagi va Stili",
+      "date": "2026-05-23",
+      "time": "15:00",
+      "status": "pending",
+      "createdAt": "2026-05-23T05:16:21.563Z"
+    }
+  ]
+}

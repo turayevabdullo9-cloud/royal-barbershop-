@@ -1,0 +1,6 @@
+{
+  "name": "Royal Barber",
+  "description": "Premium luxury barber shop booking platform where clients can select master assistant barbers, book available slots, and manage reservations, paired with an elegant master administrator dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
